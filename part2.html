@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> Part2 Basis Theory — Tailwind mockup</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--hero-size:clamp(28px,4.5vw,48px)}
+    .hero-illustration{max-width:560px}
+  </style>
+</head>
+<body class="antialiased text-slate-800 bg-white">
+
+  <div class="bg-[#e6ffea] border-b border-[#d8f6d9] text-[#065f46] text-sm text-center py-2">Basis Theory — Built to keep customers transacting</div>
+
+  <header class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <div class="w-11 h-11 bg-black rounded flex items-center justify-center text-white font-semibold">BT</div>
+      <nav class="hidden lg:flex gap-6 text-sm text-slate-600">
+        <a href="#" class="hover:text-slate-900">Products</a>
+        <a href="#" class="hover:text-slate-900">Why Basis</a>
+        <a href="#" class="hover:text-slate-900">Developers</a>
+        <a href="#" class="hover:text-slate-900">Resources</a>
+      </nav>
+    </div>
+
+    <div class="flex items-center gap-3">
+      <a href="#" class="text-sm text-slate-600 hover:underline">Contact</a>
+      <a href="#" class="text-sm px-3 py-1 rounded border border-slate-200">Log in</a>
+      <a href="#" class="text-sm bg-slate-900 text-white px-4 py-2 rounded">Get started</a>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6">
+    <section class="grid md:grid-cols-2 gap-10 items-center py-16">
+      <div>
+        <h1 class="font-extrabold leading-tight" style="font-size:var(--hero-size);">Built to keep customers<br class="hidden sm:block"> transacting</h1>
+        <p class="mt-6 text-slate-600 max-w-xl">More than a token vault — Basis Theory routes, tokenizes, and optimizes your payments stack to increase conversion, reduce fraud, and accelerate time-to-revenue.</p>
+
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#" class="inline-block bg-emerald-600 text-white px-6 py-3 rounded shadow">Request a demo</a>
+          <a href="#" class="inline-block border border-slate-200 px-6 py-3 rounded">Start implementing</a>
+        </div>
+
+        <div class="mt-8 text-sm text-slate-500">Trusted by</div>
+        <div class="mt-4 flex items-center gap-6">
+          <div class="h-8 w-28 bg-slate-100 rounded flex items-center justify-center text-xs">Pinterest</div>
+          <div class="h-8 w-28 bg-slate-100 rounded flex items-center justify-center text-xs">Revolut</div>
+          <div class="h-8 w-28 bg-slate-100 rounded flex items-center justify-center text-xs">Qum</div>
+          <div class="h-8 w-28 bg-slate-100 rounded flex items-center justify-center text-xs">Shop</div>
+        </div>
+      </div>
+
+      <div class="flex justify-center md:justify-end">
+        <svg class="hero-illustration" viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="illustration">
+          <rect x="10" y="10" width="680" height="400" rx="22" fill="transparent" />
+          <rect x="50" y="40" width="380" height="260" rx="18" fill="#fff" stroke="#E6EEF3" stroke-width="2"/>
+          <rect x="460" y="90" width="160" height="160" rx="20" fill="#F1F5F9" />
+          <rect x="90" y="80" width="280" height="28" rx="6" fill="#E6EEF3" />
+          <rect x="90" y="120" width="220" height="14" rx="6" fill="#E6EEF3" />
+          <rect x="110" y="160" width="170" height="12" rx="6" fill="#E6EEF3" />
+          <circle cx="540" cy="170" r="12" fill="#059669" />
+          <path d="M510 60 L620 20" stroke="#93C5FD" stroke-width="6" stroke-linecap="round" />
+        </svg>
+      </div>
+    </section>
+    <section class="mt-10 bg-slate-900 text-white py-12">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-lg font-semibold">Never miss a payment</div>
+        <div class="flex gap-6 items-center mt-4 md:mt-0">
+          <div class="h-10 w-36 bg-white/10 rounded flex items-center justify-center text-xs">Pinterest</div>
+          <div class="h-10 w-36 bg-white/10 rounded flex items-center justify-center text-xs">Revolut</div>
+          <div class="h-10 w-36 bg-white/10 rounded flex items-center justify-center text-xs">Plaid</div>
+          <div class="h-10 w-36 bg-white/10 rounded flex items-center justify-center text-xs">Shop</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid md:grid-cols-2 gap-12 items-start py-16">
+      <div>
+        <h2 class="text-2xl font-bold">Never miss a payment</h2>
+        <p class="mt-4 text-slate-600">An integrated payments stack that reduces churn by handling retries, tokenization, and intelligent routing for you.</p>
+        <ul class="mt-6 space-y-3 text-slate-600">
+          <li>Smart retry logic and monitoring</li>
+          <li>Tokenized customer profiles</li>
+          <li>Multi-processor routing for higher approvals</li>
+        </ul>
+      </div>
+
+      <div class="flex justify-center md:justify-end">
+        <div class="w-full max-w-md border rounded shadow p-6">
+          <div class="h-44 bg-slate-50 rounded mb-4"></div>
+          <h3 class="font-semibold">Increase basket size and brand loyalty</h3>
+          <p class="mt-2 text-sm text-slate-600">Combine omnichannel data into a single point of view to personalize checkout and increase conversion.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t pt-8 pb-16 text-sm text-slate-500">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between">
+        <div>© 2025 Basis Theory</div>
+        <div class="flex gap-4 mt-4 md:mt-0">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
